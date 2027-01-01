@@ -2,7 +2,7 @@
 
 > Automatic monitor github cve using Github Actions
 
-Last generated: 2026-12-31 07:42:59.069541
+Last generated: 2027-01-01 07:52:45.036071
 
 | CVE | Name | Description | Date |
 |---|---|---|---|
